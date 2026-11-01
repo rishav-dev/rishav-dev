@@ -45,7 +45,7 @@ against my data. If I cannot link it, it is not on this page.
 <tr>
 <td width="50%" valign="top">
 
-### [Mental Health Signal on Reddit](https://github.com/rishav-dev/MentalHealthResearch-SocialMedia)
+### [Mental Health Signal on Reddit](https://github.com/rishav-dev/reddit-mental-health-analysis)
 
 <img src="https://img.shields.io/badge/25,886-posts_and_comments-22D9FF?style=flat-square&labelColor=050509" alt="25,886 posts and comments" />
 
@@ -61,7 +61,7 @@ the repo.
 </td>
 <td width="50%" valign="top">
 
-### [Campus Safety Alerts, Ten Universities](https://github.com/rishav-dev/Project-DACSS-758)
+### [Campus Safety Alerts, Ten Universities](https://github.com/rishav-dev/campus-safety-alerts)
 
 <img src="https://img.shields.io/badge/519-documents,_10_universities-FFB02E?style=flat-square&labelColor=050509" alt="519 documents across 10 universities" />
 
@@ -79,7 +79,7 @@ timestamp.
 <tr>
 <td width="50%" valign="top">
 
-### [The Evolution of the Billboard Hot 100](https://github.com/rishav-dev/690s-final)
+### [The Evolution of the Billboard Hot 100](https://github.com/rishav-dev/billboard-hot100-scrollytelling)
 
 <img src="https://img.shields.io/badge/24-years_of_charts,_scrollytold-6258FF?style=flat-square&labelColor=050509" alt="24 years of charts" />
 
