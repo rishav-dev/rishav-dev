@@ -7,7 +7,7 @@
 <a href="https://www.rishavchakravarty.com"><img src="https://img.shields.io/badge/Portfolio-rishavchakravarty.com-22D9FF?style=for-the-badge&labelColor=050509&logo=googlechrome&logoColor=22D9FF" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/rishav-dsc"><img src="https://img.shields.io/badge/LinkedIn-rishav--dsc-6258FF?style=for-the-badge&labelColor=050509&logo=linkedin&logoColor=6258FF" alt="LinkedIn" /></a>
 <a href="https://kinnovationgroup.com"><img src="https://img.shields.io/badge/Venture_studio-Kinnovation-FFB02E?style=for-the-badge&labelColor=050509&logo=rocket&logoColor=FFB02E" alt="Kinnovation" /></a>
-<a href="mailto:rishavchakra@umass.edu"><img src="https://img.shields.io/badge/Email-rishavchakra@umass.edu-B2FF3E?style=for-the-badge&labelColor=050509&logo=gmail&logoColor=B2FF3E" alt="Email" /></a>
+<a href="mailto:rishavchakravarty18@gmail.com"><img src="https://img.shields.io/badge/Email-rishavchakravarty18@gmail.com-B2FF3E?style=for-the-badge&labelColor=050509&logo=gmail&logoColor=B2FF3E" alt="Email" /></a>
 
 </div>
 
@@ -257,5 +257,5 @@ Selected for the **Franklin County CDC Entrepreneurs Accelerator**, Spring 2026.
 </div>
 
 <div align="center">
-  <sub>Amherst, Massachusetts · <a href="mailto:rishavchakra@umass.edu">rishavchakra@umass.edu</a></sub>
+  <sub>Amherst, Massachusetts · <a href="mailto:rishavchakravarty18@gmail.com">rishavchakravarty18@gmail.com</a></sub>
 </div>
